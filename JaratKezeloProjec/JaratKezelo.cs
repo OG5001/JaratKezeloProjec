@@ -41,8 +41,12 @@ namespace JaratKezeloProjec
                     jarat.Keses1 += keses;
 
                 }
+                else
+                {
+                    throw new ArgumentException();
+                }
             }
-            throw new ArgumentException("Nincs ilyen járat!");
+
         }
 
         public DateTime MikorIndul(string jaratSzam)
